@@ -68,9 +68,6 @@
           <a href="https://www.iexindia.com/" target="_blank" rel="noopener noreferrer" class="ticker-link ticker-emerald" title="Open IEX India Day-Ahead Market">
             IEX DAM ₹4.09 <span aria-hidden="true">↗</span>
           </a>
-          <a href="https://www.iexindia.com/" target="_blank" rel="noopener noreferrer" class="ticker-link ticker-cyan" title="IEX Solar vs Night Peak Spread">
-            ₹1.86 → ₹3.56 <span aria-hidden="true">↗</span>
-          </a>
           <a href="https://cercind.gov.in/regulations/207-GAZ.pdf" target="_blank" rel="noopener noreferrer" class="ticker-link ticker-amber" title="Open CERC REC 1st Amendment 2026 PDF">
             BESS REC 3.0x <span aria-hidden="true">↗</span>
           </a>
@@ -79,9 +76,47 @@
           <span id="theme-toggle-icon" aria-hidden="true">☀</span>
           <span id="theme-toggle-label">Light</span>
         </button>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="hamburger-box" aria-hidden="true">
+            <span class="hamburger-line line-top"></span>
+            <span class="hamburger-line line-mid"></span>
+            <span class="hamburger-line line-bot"></span>
+          </span>
+        </button>
       </div>
     </div>
   </header>
+
+  <!-- Mobile Slide-Over Hamburger Drawer -->
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop" hidden></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation menu" aria-hidden="true">
+    <div class="mobile-drawer-head">
+      <span class="brand-name">Litt Energy</span>
+      <button type="button" id="mobile-drawer-close" class="btn-icon-close" aria-label="Close menu">×</button>
+    </div>
+
+    <nav class="mobile-drawer-nav" aria-label="Mobile sections">
+      <button type="button" class="drawer-nav-item is-active" data-view="home" aria-current="page">Home</button>
+      <button type="button" class="drawer-nav-item" data-view="cases">Case Studies</button>
+      <button type="button" class="drawer-nav-item" data-view="os">Litt OS</button>
+      <button type="button" class="drawer-nav-item" data-view="trade">Carbon Trade</button>
+      <button type="button" class="drawer-nav-item" data-view="contact">Contact</button>
+    </nav>
+
+    <div class="mobile-drawer-divider"></div>
+
+    <div class="mobile-drawer-markets">
+      <span class="drawer-section-label">Live Market Sources</span>
+      <a href="https://www.iexindia.com/" target="_blank" rel="noopener noreferrer" class="drawer-ticker-link ticker-emerald">
+        <span>IEX DAM ₹4.09</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+      <a href="https://cercind.gov.in/regulations/207-GAZ.pdf" target="_blank" rel="noopener noreferrer" class="drawer-ticker-link ticker-amber">
+        <span>BESS REC 3.0x</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </aside>
 
   <main id="main-workspace" class="workspace" tabindex="-1">
     <!-- ================================================================== -->

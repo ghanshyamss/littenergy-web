@@ -253,7 +253,7 @@ function activateView(viewName, osTabId = null) {
     shellBar.hidden = viewName !== 'os' && viewName !== 'trade';
   }
 
-  for (const pill of document.querySelectorAll('.nav-pill[data-view]')) {
+  for (const pill of document.querySelectorAll('.nav-pill[data-view], .drawer-nav-item[data-view]')) {
     const isMatch = pill.dataset.view === viewName;
     pill.classList.toggle('is-active', isMatch);
     if (isMatch) {
@@ -446,6 +446,63 @@ function setupNavigation() {
       activateView(pill.dataset.view);
     });
   }
+
+  // Smooth Mobile Slide-Over Hamburger Drawer
+  const menuBtn = document.getElementById('mobile-menu-btn');
+  const drawer = document.getElementById('mobile-drawer');
+  const backdrop = document.getElementById('mobile-drawer-backdrop');
+  const closeBtn = document.getElementById('mobile-drawer-close');
+  let backdropHideTimer = null;
+
+  const setDrawerOpen = (open) => {
+    if (!menuBtn || !drawer || !backdrop) return;
+    if (backdropHideTimer) {
+      clearTimeout(backdropHideTimer);
+      backdropHideTimer = null;
+    }
+    menuBtn.classList.toggle('is-open', open);
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    drawer.classList.toggle('is-open', open);
+    drawer.setAttribute('aria-hidden', String(!open));
+    document.body.classList.toggle('drawer-open', open);
+
+    if (open) {
+      backdrop.hidden = false;
+      requestAnimationFrame(() => backdrop.classList.add('is-open'));
+    } else {
+      backdrop.classList.remove('is-open');
+      backdropHideTimer = setTimeout(() => {
+        if (!drawer.classList.contains('is-open')) backdrop.hidden = true;
+      }, 300);
+    }
+  };
+
+  menuBtn?.addEventListener('click', () => {
+    setDrawerOpen(!drawer?.classList.contains('is-open'));
+  });
+  closeBtn?.addEventListener('click', () => setDrawerOpen(false));
+  backdrop?.addEventListener('click', () => setDrawerOpen(false));
+
+  for (const item of document.querySelectorAll('.drawer-nav-item[data-view]')) {
+    item.addEventListener('click', () => {
+      activateView(item.dataset.view);
+      setDrawerOpen(false);
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && drawer?.classList.contains('is-open')) {
+      setDrawerOpen(false);
+    }
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 960 && drawer?.classList.contains('is-open')) {
+      setDrawerOpen(false);
+    }
+  });
 
   document.getElementById('cta-scroll-explore')?.addEventListener('click', () => {
     const target = document.getElementById('band-industries');
