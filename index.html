@@ -1,0 +1,1527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://formsubmit.co; base-uri 'self'; form-action 'self' https://formsubmit.co; object-src 'none';">
+  <meta name="description" content="Litt Energy connects your electricity meter to remote solar and battery farms in India via Virtual Net Metering — cutting power bills up to 45% with zero rooftop panels.">
+  <title>Litt Energy | Remote Solar, Storage &amp; Carbon Platform for India</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23052e20'/%3E%3Cpath d='M17 5L8 18h7l-1 9 10-13h-7z' fill='%2334d399'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a href="#main-workspace" class="skip-link visually-hidden">Skip to main content</a>
+
+  <!-- Ambient Neon Backdrop + Persistent Full-Scroll Fading Ghibli Side Margins -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-emerald"></div>
+    <div class="ambient-orb orb-cyan"></div>
+    <div class="ambient-grid"></div>
+    <div class="ghibli-margin margin-left"></div>
+    <div class="ghibli-margin margin-right"></div>
+    <div class="roaming-bolts">
+      <svg class="roam-bolt rb-1" viewBox="0 0 24 24" width="20" height="20"><path d="M13 2L4 14h7l-1 8 10-12h-7z" fill="#34d399"/></svg>
+      <svg class="roam-bolt rb-2" viewBox="0 0 24 24" width="16" height="16"><path d="M13 2L4 14h7l-1 8 10-12h-7z" fill="#22d3ee"/></svg>
+      <svg class="roam-bolt rb-3" viewBox="0 0 24 24" width="18" height="18"><path d="M13 2L4 14h7l-1 8 10-12h-7z" fill="#facc15"/></svg>
+      <svg class="roam-bolt rb-4" viewBox="0 0 24 24" width="16" height="16"><path d="M13 2L4 14h7l-1 8 10-12h-7z" fill="#c084fc"/></svg>
+      <svg class="roam-bolt rb-5" viewBox="0 0 24 24" width="15" height="15"><path d="M13 2L4 14h7l-1 8 10-12h-7z" fill="#fb7185"/></svg>
+      <svg class="roam-bolt rb-6" viewBox="0 0 24 24" width="17" height="17"><path d="M13 2L4 14h7l-1 8 10-12h-7z" fill="#a3e635"/></svg>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button type="button" id="brand-home-btn" class="brand-block" aria-label="Litt Energy Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="32" height="32">
+            <rect width="32" height="32" rx="9" fill="#06281c" stroke="#34d399" stroke-width="1.4"></rect>
+            <path d="M17.5 5.5L8.5 18h7l-1 8.5 9.5-12.5h-7z" fill="#34d399"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong class="brand-name">Litt Energy</strong>
+          <span class="brand-sub">Remote Solar • Storage • Carbon</span>
+        </span>
+      </button>
+
+      <nav class="primary-nav" aria-label="Primary sections">
+        <button type="button" id="nav-home" class="nav-pill is-active" data-view="home" aria-current="page">
+          Home
+        </button>
+        <button type="button" id="nav-cases" class="nav-pill" data-view="cases">
+          Case Studies
+        </button>
+        <button type="button" id="nav-os" class="nav-pill" data-view="os">
+          Litt OS
+        </button>
+        <button type="button" id="nav-trade" class="nav-pill" data-view="trade">
+          Carbon Trade
+        </button>
+        <button type="button" id="nav-contact" class="nav-pill" data-view="contact">
+          Contact
+        </button>
+      </nav>
+
+      <div class="topbar-right">
+        <div class="market-tickers" aria-label="Verified live market source links">
+          <a href="https://www.iexindia.com/" target="_blank" rel="noopener noreferrer" class="ticker-link ticker-emerald" title="Open IEX India Day-Ahead Market">
+            IEX DAM ₹4.09 <span aria-hidden="true">↗</span>
+          </a>
+          <a href="https://www.iexindia.com/" target="_blank" rel="noopener noreferrer" class="ticker-link ticker-cyan" title="IEX Solar vs Night Peak Spread">
+            ₹1.86 → ₹3.56 <span aria-hidden="true">↗</span>
+          </a>
+          <a href="https://cercind.gov.in/regulations/207-GAZ.pdf" target="_blank" rel="noopener noreferrer" class="ticker-link ticker-amber" title="Open CERC REC 1st Amendment 2026 PDF">
+            BESS REC 3.0x <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <button type="button" id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Switch to light theme" title="Toggle Light / Dark theme">
+          <span id="theme-toggle-icon" aria-hidden="true">☀</span>
+          <span id="theme-toggle-label">Light</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-workspace" class="workspace" tabindex="-1">
+    <!-- ================================================================== -->
+    <!-- VIEW 1: VAST ORGANIC BRAND LANDING PAGE                            -->
+    <!-- ================================================================== -->
+    <section id="view-home" class="view-section">
+      <!-- BAND 1: VAST ABOVE-THE-FOLD HERO -->
+      <div class="hero-vast">
+        <span class="hero-eyebrow">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Virtual Net Metering • Built for India's Factories, MSMEs &amp; Flats
+        </span>
+        <h1 class="hero-vast-title">
+          Solar on your bill.<br>
+          <span class="neon-text">Zero panels on your roof.</span>
+        </h1>
+        <p class="hero-vast-desc">
+          Litt Energy connects your electricity meter to remote solar &amp; battery farms through Virtual Net Metering — cutting power bills by up to 45%, earning verified carbon credits, and keeping your factory export-ready from one simple window.
+        </p>
+
+        <div class="hero-vast-actions">
+          <button type="button" id="cta-scroll-explore" class="btn btn-primary btn-lg">
+            See Where It Fits Best <span aria-hidden="true">↓</span>
+          </button>
+          <button type="button" id="cta-open-os" class="btn btn-neon-outline btn-lg">
+            Launch Litt OS <span aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <div class="hero-trust-line">
+          <span>1–2 MW Govt. of Rajasthan Anchor</span>
+          <span aria-hidden="true">·</span>
+          <span>VCCE TBI Incubated</span>
+          <span aria-hidden="true">·</span>
+          <span>Works from 5 kW Flats to 10+ MW Plants</span>
+        </div>
+
+        <a href="#band-calculator" class="scroll-cue" aria-label="Scroll to calculate your savings">
+          <span>Calculate your savings</span>
+          <span class="scroll-arrow" aria-hidden="true">↓</span>
+        </a>
+      </div>
+
+      <!-- BAND 1.5: INSTANT SAVINGS FORECASTER (INSPIRED BY CLEAN DIGITAL SOLAR UX) -->
+      <div id="band-calculator" class="landing-band">
+        <div class="band-header">
+          <span class="eyebrow">Instant Savings Forecaster</span>
+          <h2 class="band-title">See how much you save in 10 seconds.</h2>
+          <p class="band-sub">Enter your average monthly electricity bill and choose how much you want to offset with remote solar — zero rooftop installation required.</p>
+        </div>
+
+        <div class="calc-card">
+          <div class="calc-inputs">
+            <div class="calc-mode-row" role="group" aria-label="Calculator buyer mode">
+              <button type="button" class="calc-mode-btn is-active" data-calc-mode="flat">Metro / Urban Flat</button>
+              <button type="button" class="calc-mode-btn" data-calc-mode="factory">Factory / MSME</button>
+            </div>
+
+            <div class="field">
+              <label for="home-bill-input">Your Average Monthly Electricity Bill (₹)</label>
+              <input type="number" id="home-bill-input" min="500" max="5000000" step="100" value="5000" inputmode="numeric">
+            </div>
+
+            <div class="slider-control">
+              <div class="slider-label-row">
+                <label for="home-offset-slider">Target Bill Offset (%)</label>
+                <strong class="accent-text tabular" id="home-offset-label">75%</strong>
+              </div>
+              <input type="range" id="home-offset-slider" min="25" max="100" step="5" value="75">
+            </div>
+
+            <div class="calc-trust-chips">
+              <span>✓ Zero rooftop hardware</span>
+              <span>✓ Portable if you move</span>
+              <span>✓ Bharat Connect (BBPS)</span>
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <div class="calc-highlight">
+              <span class="kpi-label">Estimated Monthly Savings</span>
+              <strong class="calc-big-val tabular" id="calc-monthly-save" data-testid="calc-monthly-save">₹3,750 / mo</strong>
+              <span class="subline" id="calc-annual-save">₹45,000 / year • ₹6,75,000 over 15 years</span>
+            </div>
+
+            <dl class="metric-grid">
+              <div class="metric-box">
+                <dt>Remote Solar Needed</dt>
+                <dd class="tabular" id="calc-solar-kw">3.5 kW</dd>
+              </div>
+              <div class="metric-box">
+                <dt>Clean Power / Month</dt>
+                <dd class="tabular" id="calc-kwh-mo">455 kWh</dd>
+              </div>
+              <div class="metric-box">
+                <dt>One-Time Reservation</dt>
+                <dd class="tabular strong-text" id="calc-capex">₹1,82,000</dd>
+              </div>
+              <div class="metric-box">
+                <dt>CO2 Cut Every Year</dt>
+                <dd class="tabular accent-text" id="calc-co2-yr">3.7 tCO2e / yr</dd>
+              </div>
+            </dl>
+
+            <div class="calc-cta-row">
+              <button type="button" class="btn btn-primary" data-jump="billing">Open Full Simulator in Litt OS →</button>
+              <button type="button" class="btn btn-secondary" data-footer-view="contact">Talk to Founder</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAND 2: ONE CONNECTION, THREE WINS (PLAIN ENGLISH) -->
+      <div id="band-three-wins" class="landing-band">
+        <div class="band-header">
+          <span class="eyebrow">Why Factories &amp; MSMEs Switch</span>
+          <h2 class="band-title">One meter connection. Three measurable wins.</h2>
+          <p class="band-sub">No rooftop drilling, no maintenance crew, and no confusing broker chain. Everything settles through your existing DISCOM bill and one clean dashboard.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-num">01 · BILL SAVINGS</span>
+            <h3>Cut Monthly Power Bills 30–45%</h3>
+            <p>Swap ₹8.50–₹11.52/kWh commercial &amp; factory grid tariffs for clean remote solar + battery power at ₹4.00–₹4.80/kWh — with zero upfront rooftop capex.</p>
+            <button type="button" class="link-btn" data-jump="billing">Calculate Bill Offset →</button>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-num">02 · CARBON CREDITS</span>
+            <h3>Earn Verified Green Credits</h3>
+            <p>Every megawatt-hour of remote solar + co-located battery power builds auditable Indian Carbon Market (CCTS) and 3.0x BESS REC value automatically.</p>
+            <button type="button" class="link-btn" data-jump="trade">Explore Credit Trade →</button>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-num">03 · EXPORT COMPLIANCE</span>
+            <h3>Pass EU CBAM &amp; Buyer Audits</h3>
+            <p>Paper RECs don't reduce EU carbon border taxes. Physical Virtual Net Metering &amp; Open Access power legally cuts your factory's Scope 2 emissions for global buyers.</p>
+            <button type="button" class="link-btn" data-jump="carbon">Check Factory CBAM →</button>
+          </article>
+        </div>
+      </div>
+
+      <!-- BAND 3: SPACIOUS NEON ENERGY FLOW DIAGRAM -->
+      <div class="landing-band">
+        <div class="band-header">
+          <span class="eyebrow">How Virtual Net Metering Works</span>
+          <h2 class="band-title">Desert sun &amp; grid batteries, streamed straight to your meter.</h2>
+          <p class="band-sub">Power is generated at utility-scale solar + battery parks in Rajasthan, tracked every 15 minutes via smart IoT meters, and credited directly onto your monthly bill.</p>
+        </div>
+
+        <div class="neon-diagram-card neon-diagram-wide">
+          <div class="diagram-head">
+            <span class="diagram-title">Live Grid Architecture • Remote Solar + BESS → Litt OS → Your Meter</span>
+            <button type="button" id="toggle-flow-motion" class="btn-ghost-xs">Pause flow</button>
+          </div>
+
+          <svg id="neon-grid-svg" class="neon-svg" viewBox="0 0 720 310" role="img" aria-label="Neon energy flow showing remote solar and battery farms in Rajasthan connecting through Virtual Net Metering and Litt OS to flats, offices, and factories">
+            <defs>
+              <linearGradient id="neonLineSolar" gradientUnits="userSpaceOnUse" x1="426" y1="0" x2="518" y2="0">
+                <stop offset="0%" stop-color="#a3e635"></stop>
+                <stop offset="50%" stop-color="#34d399"></stop>
+                <stop offset="100%" stop-color="#22d3ee"></stop>
+              </linearGradient>
+              <linearGradient id="neonLineSolarIn" gradientUnits="userSpaceOnUse" x1="196" y1="0" x2="294" y2="0">
+                <stop offset="0%" stop-color="#a3e635"></stop>
+                <stop offset="50%" stop-color="#34d399"></stop>
+                <stop offset="100%" stop-color="#22d3ee"></stop>
+              </linearGradient>
+              <linearGradient id="neonLineCyan" gradientUnits="userSpaceOnUse" x1="196" y1="0" x2="294" y2="0">
+                <stop offset="0%" stop-color="#22d3ee"></stop>
+                <stop offset="100%" stop-color="#34d399"></stop>
+              </linearGradient>
+              <filter id="neonGlow" filterUnits="userSpaceOnUse" x="0" y="0" width="720" height="310">
+                <feGaussianBlur stdDeviation="4" result="blur"></feGaussianBlur>
+                <feMerge>
+                  <feMergeNode in="blur"></feMergeNode>
+                  <feMergeNode in="SourceGraphic"></feMergeNode>
+                </feMerge>
+              </filter>
+            </defs>
+
+            <!-- Background rails -->
+            <path d="M 196 112 C 246 112, 252 155, 294 155" fill="none" stroke="rgba(52,211,153,0.18)" stroke-width="3"></path>
+            <path d="M 196 206 C 246 206, 252 155, 294 155" fill="none" stroke="rgba(34,211,238,0.18)" stroke-width="3"></path>
+            <path d="M 426 155 C 470 155, 476 74, 518 74" fill="none" stroke="rgba(52,211,153,0.18)" stroke-width="3"></path>
+            <path d="M 426 155 L 518 155" fill="none" stroke="rgba(52,211,153,0.18)" stroke-width="3"></path>
+            <path d="M 426 155 C 470 155, 476 236, 518 236" fill="none" stroke="rgba(52,211,153,0.18)" stroke-width="3"></path>
+
+            <!-- Animated pulses (equal across all 3 outputs) -->
+            <path class="flow-line" d="M 196 112 C 246 112, 252 155, 294 155" fill="none" stroke="url(#neonLineSolarIn)" stroke-width="2.6" filter="url(#neonGlow)"></path>
+            <path class="flow-line flow-delay-1" d="M 196 206 C 246 206, 252 155, 294 155" fill="none" stroke="url(#neonLineCyan)" stroke-width="2.6" filter="url(#neonGlow)"></path>
+            <path class="flow-line flow-delay-2" d="M 426 155 C 470 155, 476 74, 518 74" fill="none" stroke="url(#neonLineSolar)" stroke-width="2.6" filter="url(#neonGlow)"></path>
+            <path class="flow-line flow-delay-2" d="M 426 155 L 518 155" fill="none" stroke="url(#neonLineSolar)" stroke-width="2.6" filter="url(#neonGlow)"></path>
+            <path class="flow-line flow-delay-2" d="M 426 155 C 470 155, 476 236, 518 236" fill="none" stroke="url(#neonLineSolar)" stroke-width="2.6" filter="url(#neonGlow)"></path>
+
+            <!-- NODE 1A: Solar Park (with Sun Icon, zero overflow) -->
+            <g transform="translate(16, 74)">
+              <rect class="svg-node svg-node-emerald" width="180" height="76" rx="14" fill="rgba(8,36,25,0.92)" stroke="#34d399" stroke-width="1.5" filter="url(#neonGlow)"></rect>
+              <g transform="translate(14, 15)">
+                <circle cx="11" cy="11" r="6" fill="#a3e635"></circle>
+                <path d="M11 1v2.5M11 18.5V21M1 11h2.5M18.5 11H21M3.8 3.8l1.8 1.8M16.4 16.4l1.8 1.8M18.2 3.8l-1.8 1.8M5.6 16.4l-1.8 1.8" stroke="#a3e635" stroke-width="1.6" stroke-linecap="round"></path>
+              </g>
+              <text class="svg-title" x="44" y="30" fill="#ecfdf5" font-size="12" font-weight="700">Rajasthan Solar</text>
+              <text class="svg-sub" x="14" y="50" fill="#94a3b8" font-size="10">Utility-scale solar park</text>
+              <text class="svg-accent-emerald" x="14" y="65" fill="#34d399" font-size="10" font-weight="700">₹1.86/kWh solar hours</text>
+            </g>
+
+            <!-- NODE 1B: Grid Battery (with Battery Icon, zero overflow) -->
+            <g transform="translate(16, 168)">
+              <rect class="svg-node svg-node-cyan" width="180" height="76" rx="14" fill="rgba(8,30,38,0.92)" stroke="#22d3ee" stroke-width="1.5" filter="url(#neonGlow)"></rect>
+              <g transform="translate(15, 16)">
+                <rect x="2" y="3" width="14" height="17" rx="3" fill="none" stroke="#22d3ee" stroke-width="1.8"></rect>
+                <rect x="6" y="0" width="6" height="3" rx="1" fill="#22d3ee"></rect>
+                <rect x="5" y="7" width="8" height="4" rx="1" fill="#22d3ee"></rect>
+                <rect x="5" y="13" width="8" height="4" rx="1" fill="#34d399"></rect>
+              </g>
+              <text class="svg-title" x="42" y="30" fill="#ecfeff" font-size="12" font-weight="700">Grid Battery (BESS)</text>
+              <text class="svg-sub" x="14" y="50" fill="#94a3b8" font-size="10">Evening peak + 3x RECs</text>
+              <text class="svg-accent-cyan" x="14" y="65" fill="#22d3ee" font-size="10" font-weight="700">₹3.56/kWh night peak</text>
+            </g>
+
+            <!-- CENTER HUB: Litt OS -->
+            <g transform="translate(294, 102)">
+              <rect class="svg-node svg-node-hub" width="132" height="106" rx="18" fill="rgba(5,46,32,0.95)" stroke="#34d399" stroke-width="2" filter="url(#neonGlow)"></rect>
+              <path d="M68 18L56 36h9l-1.5 13 13-17h-9z" fill="#a3e635"></path>
+              <text class="svg-hub-title" x="66" y="68" text-anchor="middle" fill="#ffffff" font-size="13.5" font-weight="800">LITT OS</text>
+              <text class="svg-accent-emerald" x="66" y="83" text-anchor="middle" fill="#6ee7b7" font-size="9.5" font-weight="700">VNM • GNM • GEOA</text>
+              <text class="svg-sub" x="66" y="96" text-anchor="middle" fill="#94a3b8" font-size="8.8">15-min IoT Meter Sync</text>
+            </g>
+
+            <!-- ENDPOINT 1: Flats & Offices (with Building Icon) -->
+            <g transform="translate(518, 40)">
+              <rect class="svg-node svg-node-emerald" width="186" height="68" rx="12" fill="rgba(10,32,24,0.92)" stroke="rgba(52,211,153,0.6)" stroke-width="1.3"></rect>
+              <g transform="translate(14, 13)" stroke="#34d399" stroke-width="1.6" fill="none">
+                <rect x="2" y="1" width="14" height="18" rx="2"></rect>
+                <path d="M6 5h2M10 5h2M6 9h2M10 9h2M7 19v-4h4v4"></path>
+              </g>
+              <text class="svg-title" x="40" y="27" fill="#f0fdf4" font-size="11.8" font-weight="700">Flats &amp; Offices</text>
+              <text class="svg-sub" x="14" y="45" fill="#94a3b8" font-size="9.8">5 kW – 1 MW (VNM)</text>
+              <text class="svg-accent-emerald" x="14" y="59" fill="#34d399" font-size="9.8" font-weight="700">Save 30–48% via BBPS</text>
+            </g>
+
+            <!-- ENDPOINT 2: Factories & MSMEs (with Factory Icon) -->
+            <g transform="translate(518, 121)">
+              <rect class="svg-node svg-node-cyan" width="186" height="68" rx="12" fill="rgba(8,29,38,0.92)" stroke="rgba(34,211,238,0.65)" stroke-width="1.3"></rect>
+              <g transform="translate(14, 13)" stroke="#22d3ee" stroke-width="1.6" fill="none">
+                <path d="M1 19V9l6 4V9l6 4V5l5 3v11H1z"></path>
+              </g>
+              <text class="svg-title" x="40" y="27" fill="#ecfeff" font-size="11.8" font-weight="700">Factories &amp; MSMEs</text>
+              <text class="svg-sub" x="14" y="45" fill="#94a3b8" font-size="9.8">100 kW – 10+ MW (GEOA)</text>
+              <text class="svg-accent-cyan" x="14" y="59" fill="#22d3ee" font-size="9.8" font-weight="700">Bill Cut + CBAM + CCTS</text>
+            </g>
+
+            <!-- ENDPOINT 3: Carbon & REC Trade (with Leaf Icon) -->
+            <g transform="translate(518, 202)">
+              <rect class="svg-node svg-node-lime" width="186" height="68" rx="12" fill="rgba(22,34,14,0.92)" stroke="rgba(163,230,53,0.6)" stroke-width="1.3"></rect>
+              <g transform="translate(14, 13)">
+                <path d="M3 17C3 9 10 3 18 3c0 8-6 14-15 14z" fill="none" stroke="#a3e635" stroke-width="1.7"></path>
+                <path d="M3 17L12 8" stroke="#a3e635" stroke-width="1.5" stroke-linecap="round"></path>
+              </g>
+              <text class="svg-title" x="40" y="27" fill="#f7fee7" font-size="11.8" font-weight="700">Carbon &amp; REC Trade</text>
+              <text class="svg-sub" x="14" y="45" fill="#94a3b8" font-size="9.8">Single-window desk</text>
+              <text class="svg-accent-lime" x="14" y="59" fill="#a3e635" font-size="9.8" font-weight="700">Buy, sell &amp; retire lots</text>
+            </g>
+          </svg>
+
+          <div class="diagram-footer">
+            <span>Jump straight into any live module:</span>
+            <div class="diagram-links">
+              <button type="button" class="chip-jump" data-jump="billing">Multi-Entity Billing →</button>
+              <button type="button" class="chip-jump" data-jump="carbon">Factory Carbon &amp; CBAM →</button>
+              <button type="button" class="chip-jump" data-jump="trade">Carbon &amp; REC Trade →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAND 4: INTERACTIVE INDUSTRY FIT EXPLORER (WHERE REMOTE SOLAR HITS HARDEST) -->
+      <div id="band-industries" class="landing-band">
+        <div class="band-header">
+          <span class="eyebrow">Target Indian Markets</span>
+          <h2 class="band-title">Where remote solar makes the biggest impact.</h2>
+          <p class="band-sub">Click any industry to see its factory load limit, the right legal pathway (VNM vs. Group Net Metering vs. Open Access), and how to pitch bill savings + carbon + CBAM in one deal.</p>
+        </div>
+
+        <div class="industry-tabs" id="industry-selector" role="group" aria-label="Target Indian industries">
+          <button type="button" class="industry-pill is-active" data-industry="steel">Steel Rolling &amp; Forging</button>
+          <button type="button" class="industry-pill" data-industry="textiles">Textile Mills</button>
+          <button type="button" class="industry-pill" data-industry="cold">Cold Storage</button>
+          <button type="button" class="industry-pill" data-industry="stone">Stone Crushers &amp; Oil Mills</button>
+          <button type="button" class="industry-pill" data-industry="cnc">Auto &amp; CNC MSMEs</button>
+          <button type="button" class="industry-pill" data-industry="flats">Flats &amp; Offices</button>
+        </div>
+
+        <article class="industry-detail-card" id="industry-detail-card" aria-live="polite">
+          <div class="industry-detail-main">
+            <div class="industry-badges-row">
+              <span class="badge badge-emerald" id="ind-load-badge">500 kW – 5+ MW HT</span>
+              <span class="badge badge-sky" id="ind-route-badge">GEOA / Group Captive (0% CSS)</span>
+            </div>
+            <h3 id="ind-title">Steel Rolling Mills &amp; Induction Furnaces</h3>
+            <p id="ind-why" class="industry-why">
+              Electricity makes up 35–40% of operating cost, while hot, dusty factory roofs cannot hold MW-scale solar panels.
+            </p>
+            <div class="industry-pitch-box">
+              <strong>3-in-1 Plant Pitch:</strong>
+              <span id="ind-pitch">Cut ₹8.50–₹11.52/kWh HT bills by 30–40%, earn verified BEE CCTS carbon credits, and directly lower EU CBAM tax exposure on steel exports (CN 7208).</span>
+            </div>
+          </div>
+
+          <div class="industry-detail-side">
+            <dl class="industry-metrics">
+              <div>
+                <dt>Typical Savings</dt>
+                <dd class="accent-text tabular" id="ind-savings">30–40% / mo</dd>
+              </div>
+              <div>
+                <dt>Carbon / CBAM</dt>
+                <dd class="strong-text" id="ind-cbam">High (Direct EU CBAM + CCTS)</dd>
+              </div>
+              <div>
+                <dt>Best Indian Hubs</dt>
+                <dd id="ind-hubs">Pune, Bhiwadi, Raipur, Mandi Gobindgarh</dd>
+              </div>
+            </dl>
+            <button type="button" id="ind-simulate-btn" class="btn btn-primary btn-full">
+              Simulate This Plant in Litt OS →
+            </button>
+          </div>
+        </article>
+
+        <div class="exclusion-note">
+          <strong>Honest Market Filter — Where It Doesn't Fit First:</strong>
+          <span><strong>Sugar Mills</strong> already generate cheap captive power via bagasse cogeneration during crushing season (useful mainly off-season). <strong>Shipyards</strong> (5–20+ MW coastal bursts) sit above MSME VNM/GNM caps and require dedicated ISTS Open Access + BESS peak shaving.</span>
+        </div>
+      </div>
+
+      <!-- BAND 5: FACTORY LOAD-LIMIT GUIDE (VNM vs GNM vs GEOA) -->
+      <div class="landing-band">
+        <div class="band-header">
+          <span class="eyebrow">Factory Load Limits &amp; Legal Routes</span>
+          <h2 class="band-title">From a 5 kW flat to a 10+ MW factory — know your exact tier.</h2>
+          <p class="band-sub">Group Net Metering (GNM) works great up to 1 MW (5 MW in Maharashtra). Larger MW-scale plants seamlessly step into Green Energy Open Access (GEOA) &amp; Group Captive with zero upper MW cap.</p>
+        </div>
+
+        <div class="load-tier-grid">
+          <article class="tier-card">
+            <span class="tier-range">5 kW – 1 MW</span>
+            <h3>Virtual Net Metering (VNM)</h3>
+            <p class="tier-audience">Multiple flats, offices, or small MSMEs sharing 1 remote solar plant inside the same DISCOM.</p>
+            <ul class="tier-list">
+              <li><strong>Rajasthan:</strong> 1 kW–1 MW (100% Govt RESCO waiver)</li>
+              <li><strong>Karnataka / Delhi:</strong> 5 kW–1 MW (fast digital SLA)</li>
+              <li><strong>Gujarat:</strong> Up to 4 MW AC across categories</li>
+            </ul>
+          </article>
+
+          <article class="tier-card">
+            <span class="tier-range">100 kW – 1 MW</span>
+            <h3>Group Net Metering (GNM)</h3>
+            <p class="tier-audience">One company with multiple meters or sheds under the same DISCOM pooling solar across all connections.</p>
+            <ul class="tier-list">
+              <li><strong>Ideal for:</strong> Multi-shed factories, cold chains, campuses</li>
+              <li><strong>State Caps:</strong> Up to 1 MW (Raj/Kar), up to 5 MW (Mah)</li>
+              <li><strong>Benefit:</strong> Minimal wheeling friction on local feeders</li>
+            </ul>
+          </article>
+
+          <article class="tier-card tier-card-featured">
+            <span class="tier-range">100 kW – 10+ MW</span>
+            <h3>Open Access (GEOA) &amp; Group Captive</h3>
+            <p class="tier-audience">Larger MW-scale factories &amp; industrial clusters procuring off-site solar + BESS with zero upper MW cap.</p>
+            <ul class="tier-list">
+              <li><strong>National Rule:</strong> ≥100 kW single or aggregated demand</li>
+              <li><strong>Group Captive:</strong> 26% SPV equity = <strong>0% CSS waiver</strong></li>
+              <li><strong>3-in-1 Unlock:</strong> Full EU CBAM + BEE CCTS Scope 2 proof</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+
+      <!-- BAND 6: SIMPLE 3-TAB EXPANDABLE FAQS -->
+      <div id="band-faq" class="landing-band">
+        <div class="band-header">
+          <span class="eyebrow">Frequently Asked Questions</span>
+          <h2 class="band-title">Clear answers — zero fine print.</h2>
+          <p class="band-sub">Everything flat owners, renters, and factory operators ask before switching to remote solar and Virtual Net Metering.</p>
+        </div>
+
+        <div class="faq-tabs" role="group" aria-label="FAQ categories">
+          <button type="button" class="industry-pill is-active" data-faq-tab="faq-general">General</button>
+          <button type="button" class="industry-pill" data-faq-tab="faq-flats">Flats &amp; Digital Solar</button>
+          <button type="button" class="industry-pill" data-faq-tab="faq-factories">Factories, VNM &amp; Carbon</button>
+        </div>
+
+        <div id="faq-general" class="faq-list">
+          <details class="faq-item" open>
+            <summary>What is Digital Solar / Virtual Net Metering?</summary>
+            <p>Instead of installing panels on your own roof, you reserve a slice of a utility-scale solar park (in sunny states like Rajasthan). Every unit it generates either offsets your DISCOM bill directly (where VNM is live) or adds bill credits to your Litt account to pay your monthly electricity bill via Bharat Connect (BBPS).</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do I need DISCOM or housing society permission for a flat?</summary>
+            <p>No! For Digital Solar bill credits, your apartment meter stays completely untouched — zero drilling, zero society NOC, and zero DISCOM paperwork. It works across 70+ Indian utilities via Bharat Connect.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How is Litt Energy different from SundayGrids or rooftop EPCs?</summary>
+            <p>Rooftop installers require your own roof and high maintenance. Consumer-only digital solar platforms rely on tiny 50–150 kW rooftops and offer zero storage or carbon credits. Litt combines MW-scale anchor supply (1–2 MW Govt. of Rajasthan contract), co-located BESS storage, legal VNM/Open Access billing, and an EU CBAM / Indian CCTS carbon engine in one OS.</p>
+          </details>
+        </div>
+
+        <div id="faq-flats" class="faq-list" hidden>
+          <details class="faq-item" open>
+            <summary>What happens if I shift flats or move to another city?</summary>
+            <p>Your remote solar stays 100% portable. Just update your new electricity consumer number in Litt OS in 2 minutes, or list your reserved capacity on our secondary resale marketplace if you want to exit early.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I withdraw my solar credits as cash?</summary>
+            <p>No — to stay 100% compliant with RBI and SEBI guidelines, energy credits are strictly used as utility bill offsets (electricity bills &amp; supported EV charging) via licensed Bharat Connect (BBPS) payment rails. Unused credits never expire and carry forward.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do flat owners need a battery (BESS)?</summary>
+            <p>No! Individual flat owners save the most with pure remote solar (zero battery hardware cost). Batteries (BESS) are reserved for high-rise builders replacing diesel lift generators and factories shaving evening peak tariffs.</p>
+          </details>
+        </div>
+
+        <div id="faq-factories" class="faq-list" hidden>
+          <details class="faq-item" open>
+            <summary>What is the minimum factory load for Virtual Net Metering or Open Access?</summary>
+            <p>Virtual Net Metering (VNM) &amp; Group Net Metering (GNM) cover 5 kW to 1 MW (up to 5 MW in Maharashtra). Larger factories from 100 kW to 10+ MW seamlessly use Green Energy Open Access (GEOA) or Group Captive (26% equity = 0% Cross-Subsidy Surcharge).</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do these credits actually reduce EU CBAM taxes and Indian CCTS targets?</summary>
+            <p>Yes — for factories on Litt's Physical GEOA / VNM + BESS track! Unlike cheap unbundled paper RECs (which EU CBAM and BEE CCTS exclude), Litt's 15-minute ABT-metered physical green power legally reduces verified Scope 2 emissions.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I combine bills for my factory, warehouses, and home in one dashboard?</summary>
+            <p>Yes. Litt OS combines all your meters — across same-DISCOM GNM, intra-state GEOA, and Bharat Connect — into one consolidated monthly savings and net-payable ledger.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- SHARED LIVE KPI BAR + ANNOUNCER (Shown inside Litt OS & Trade)     -->
+    <!-- ================================================================== -->
+    <div id="app-shell-bar" class="app-shell-bar" hidden>
+      <section class="kpi-strip" aria-label="Cross-module portfolio summary">
+        <div class="kpi-card">
+          <span class="kpi-label">Active Solar + BESS</span>
+          <strong class="kpi-value tabular" id="kpi-capacity" data-testid="kpi-capacity">2.98 MW / 2.35 MWh</strong>
+          <span class="kpi-meta" id="kpi-entities-count">5 metered entities</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Monthly Bill Savings</span>
+          <strong class="kpi-value tabular accent-text" id="kpi-monthly-savings" data-testid="kpi-monthly-savings">₹0</strong>
+          <span class="kpi-meta" id="kpi-settled-count">1 of 5 settled (BBPS)</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">CO2 Avoided / Retired</span>
+          <strong class="kpi-value tabular" id="kpi-co2-avoided" data-testid="kpi-co2-avoided">0.0 tCO2e</strong>
+          <span class="kpi-meta" id="kpi-co2-retired-meta">0.0 tCO2e + 0.0 MWh RECs | 0.0 units retired</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Treasury &amp; Holdings</span>
+          <strong class="kpi-value tabular" id="kpi-wallet-balance" data-testid="kpi-wallet-balance">₹12,50,000</strong>
+          <span class="kpi-meta tabular" id="kpi-portfolio-units">100 credits/RECs held</span>
+        </div>
+      </section>
+
+      <div id="live-announcer" class="status-banner" role="status" aria-live="polite">
+        Live Indian market parameters loaded (CEA v22.0 0.675 tCO2/MWh • CERC REC 3.0x BESS • IEX DAM ₹4.09/kWh).
+      </div>
+    </div>
+
+    <!-- ================================================================== -->
+    <!-- VIEW 2: LITT OS (BILLING + FACTORY CARBON)                         -->
+    <!-- ================================================================== -->
+    <section id="view-os" class="view-section" hidden>
+      <nav class="subtab-nav" aria-label="Litt OS workspaces">
+        <div role="tablist" aria-label="Litt OS Modules" class="tablist">
+          <button type="button" role="tab" id="tab-billing" aria-selected="true" tabindex="0" data-panel="panel-billing" class="tab-btn">
+            <span class="tab-index">01</span>
+            <span>Multi-Entity Billing &amp; Solar</span>
+          </button>
+          <button type="button" role="tab" id="tab-carbon" aria-selected="false" tabindex="-1" data-panel="panel-carbon" class="tab-btn">
+            <span class="tab-index">02</span>
+            <span>Factory Carbon &amp; CBAM Engine</span>
+          </button>
+        </div>
+      </nav>
+
+      <!-- MODULE 1: MULTI-ENTITY BILLING & DIGITAL SOLAR -->
+      <section id="panel-billing" role="tabpanel" aria-labelledby="tab-billing" class="module-panel">
+        <div class="panel-header">
+          <div>
+            <h2>Multi-Entity Billing &amp; Digital Solar</h2>
+            <p class="panel-desc">Click any factory, office, or housing society below to adjust its remote solar &amp; battery allocation, preview 24-hour savings, and settle its electricity bill.</p>
+          </div>
+          <div class="panel-actions">
+            <button type="button" id="simulate-iot-btn" class="btn btn-secondary">Simulate Solar Pulse</button>
+            <button type="button" id="open-add-entity-btn" class="btn btn-primary">+ Add Entity</button>
+          </div>
+        </div>
+
+        <search class="filter-bar">
+          <div class="filter-group">
+            <label for="billing-usecase-filter">Use Case</label>
+            <select id="billing-usecase-filter" name="useCaseFilter">
+              <option value="ALL">All Use Cases (6 Entities)</option>
+              <option value="flats">Flats &amp; RWAs (Metro / Urban)</option>
+              <option value="multicity">Multi-City / Multi-Site Business</option>
+              <option value="industrial">Large MW-Scale &amp; Industrial Estate</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="billing-state-filter">State</label>
+            <select id="billing-state-filter" name="stateFilter">
+              <option value="ALL">All States</option>
+              <option value="Rajasthan">Rajasthan (JVVNL)</option>
+              <option value="Madhya Pradesh">Madhya Pradesh (MPWZ / MPMKVVCL)</option>
+              <option value="Delhi">Delhi (BRPL / TPDDL)</option>
+              <option value="Maharashtra">Maharashtra (MSEDCL / Adani)</option>
+              <option value="Karnataka">Karnataka (BESCOM)</option>
+            </select>
+          </div>
+          <div class="filter-group filter-grow">
+            <label for="billing-search-input">Search Entity or DISCOM</label>
+            <input type="search" id="billing-search-input" name="entitySearch" placeholder="Search flat, Indore, Pune, MSEDCL...">
+          </div>
+          <div class="telemetry-chip" id="iot-pulse-status">
+            IoT Telemetry: Nominal (1.00x sun)
+          </div>
+        </search>
+
+        <div class="billing-layout">
+          <!-- DIRECTLY CLICKABLE ENTITY CARDS (ZERO HORIZONTAL SCROLL!) -->
+          <div class="card entities-card">
+            <div class="card-head">
+              <h3>Connected Flats, Offices &amp; Factories</h3>
+              <span class="badge badge-neutral" id="visible-entity-badge">5 entities</span>
+            </div>
+            <div id="entities-list" class="entity-card-list" role="list" aria-label="Clickable metered entities"></div>
+          </div>
+
+          <aside class="card inspector-card" aria-labelledby="inspector-title">
+            <div class="card-head">
+              <div>
+                <span class="eyebrow" id="selected-entity-regime">Rajasthan • JVVNL</span>
+                <h3 id="inspector-title">Govt. of Rajasthan Secretariat Annex</h3>
+              </div>
+              <span class="badge" id="selected-entity-status-badge">Pending</span>
+            </div>
+
+            <p class="risk-callout" id="selected-entity-note"></p>
+
+            <div class="control-stack">
+              <div class="slider-control">
+                <div class="slider-label-row">
+                  <label for="solar-kw-slider">Remote Solar Allocation</label>
+                  <div class="inline-number-wrap">
+                    <input type="number" id="solar-kw-input" min="10" max="5000" step="1" aria-label="Allocated remote solar capacity in kW" class="compact-num tabular">
+                    <span class="unit-suffix">kW</span>
+                  </div>
+                </div>
+                <input type="range" id="solar-kw-slider" min="10" max="2500" step="10">
+              </div>
+
+              <div class="slider-control" id="bess-control-wrap">
+                <div class="slider-label-row">
+                  <label for="bess-kwh-slider">Battery Storage (BESS)</label>
+                  <div class="inline-number-wrap">
+                    <input type="number" id="bess-kwh-input" min="0" max="5000" step="1" aria-label="Co-located BESS capacity in kWh" class="compact-num tabular">
+                    <span class="unit-suffix">kWh</span>
+                  </div>
+                </div>
+                <input type="range" id="bess-kwh-slider" min="0" max="2500" step="20">
+              </div>
+              <div id="bess-na-note" class="diagnostic-alert is-safe" hidden>
+                <strong>Pure Virtual Net Metering Solar:</strong> On-site battery storage is not required for individual flat owners — zero hardware keeps flat bill savings clean and simple.
+              </div>
+            </div>
+
+            <dl class="metric-grid">
+              <div class="metric-box">
+                <dt>Solar Offset</dt>
+                <dd class="tabular" id="detail-solar-offset" data-testid="detail-solar-offset">0 kWh</dd>
+              </div>
+              <div class="metric-box" id="bess-shave-box">
+                <dt>Evening Peak Shaved (BESS)</dt>
+                <dd class="tabular strong-text" id="detail-bess-shave" data-testid="detail-bess-shave">0 kWh</dd>
+              </div>
+              <div class="metric-box" id="bess-value-box">
+                <dt>BESS Monthly Value Add</dt>
+                <dd class="tabular accent-text" id="detail-bess-savings" data-testid="detail-bess-savings">₹0</dd>
+              </div>
+              <div class="metric-box">
+                <dt>Normal DISCOM Bill</dt>
+                <dd class="tabular" id="detail-baseline-bill">₹0</dd>
+              </div>
+              <div class="metric-box">
+                <dt>Total Monthly Savings</dt>
+                <dd class="tabular accent-text" id="detail-net-savings" data-testid="detail-net-savings">₹0</dd>
+              </div>
+              <div class="metric-box">
+                <dt>Net Bill to Pay</dt>
+                <dd class="tabular strong-text" id="detail-net-payable" data-testid="detail-net-payable">₹0</dd>
+              </div>
+            </dl>
+
+            <figure class="chart-figure">
+              <figcaption id="hourly-chart-caption">24-Hour Load vs. Remote Solar &amp; Battery Dispatch</figcaption>
+              <svg id="hourly-curve-svg" role="img" aria-labelledby="hourly-chart-caption" viewBox="0 0 560 190" class="chart-svg">
+                <title>24-hour entity load, solar generation, and BESS dispatch curve</title>
+              </svg>
+              <div class="chart-legend" aria-hidden="true">
+                <span><i class="swatch swatch-load"></i> Facility Load</span>
+                <span><i class="swatch swatch-solar"></i> Remote Solar</span>
+                <span><i class="swatch swatch-bess"></i> Battery Peak Shave</span>
+              </div>
+            </figure>
+
+            <div class="inspector-footer">
+              <div class="rail-meta">
+                <span>Rail: <strong id="detail-rail">Bharat Connect (BBPS)</strong> · CO2 Cut: <strong id="detail-co2-avoided" class="tabular">0.00 tCO2e</strong>/mo</span>
+                <span id="detail-settled-timestamp">Awaiting settlement</span>
+              </div>
+              <button type="button" id="settle-selected-btn" class="btn btn-primary btn-full">
+                Settle Bill via Bharat Connect (BBPS)
+              </button>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- MODULE 2: INDUSTRIAL & FACTORY CARBON CREDIT ENGINE -->
+      <section id="panel-carbon" role="tabpanel" aria-labelledby="tab-carbon" class="module-panel" hidden>
+        <div class="panel-header">
+          <div>
+            <h2>Factory Carbon &amp; EU CBAM Engine</h2>
+            <p class="panel-desc">Calculate real Scope 2 emissions with official CEA grid factors, catch the DISCOM kVAh billing overstatement trap, and turn verified reductions into tradable lots.</p>
+          </div>
+          <div class="panel-actions">
+            <button type="button" id="generate-assessment-btn" class="btn btn-primary">Generate Verified Assessment</button>
+          </div>
+        </div>
+
+        <div class="carbon-grid">
+          <form id="carbon-engine-form" class="card carbon-controls-card">
+            <h3>Factory Inputs &amp; Grid Factor</h3>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="facility-select">Select Factory Preset</label>
+                <select id="facility-select" name="facilityPreset">
+                  <option value="fac-pune-forge">Pune Auto Forge (Steel • EU CBAM)</option>
+                  <option value="fac-bhiwadi-cement">Bhiwadi Cement Works (CCTS Sector)</option>
+                  <option value="fac-jaipur-cold">Jaipur Cold-Chain Hub (Thermal Storage)</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="cea-version-select">CEA Grid Emission Factor</label>
+                <select id="cea-version-select" name="ceaVersion">
+                  <option value="v20">CEA v20.0 (FY 23–24) — 0.716</option>
+                  <option value="v21">CEA v21.0 (FY 24–25) — 0.710</option>
+                  <option value="v22" selected>CEA v22.0 (FY 25–26) — 0.675</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row-3">
+              <div class="field">
+                <label for="meter-unit-select">Meter Billing Unit</label>
+                <select id="meter-unit-select" name="meterUnit">
+                  <option value="kWh">Active (kWh) — Accurate</option>
+                  <option value="kVAh">Apparent (kVAh) — Trap Check</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="carbon-reading-input">Monthly Reading</label>
+                <input type="number" id="carbon-reading-input" name="meterReading" min="100" max="5000000" step="1" inputmode="numeric" required>
+              </div>
+
+              <div class="field">
+                <label for="power-factor-input">Power Factor (PF)</label>
+                <input type="number" id="power-factor-input" name="powerFactor" min="0.60" max="1.00" step="0.01" inputmode="decimal" required>
+              </div>
+            </div>
+
+            <div class="form-row-3">
+              <div class="field">
+                <label for="production-tonnes-input">Output (tonnes/mo)</label>
+                <input type="number" id="production-tonnes-input" name="productionTonnes" min="1" max="100000" step="1" inputmode="numeric" required>
+              </div>
+
+              <div class="field">
+                <label for="eu-export-input">EU Export Share (%)</label>
+                <input type="number" id="eu-export-input" name="euExportShare" min="0" max="100" step="1" inputmode="numeric" required>
+              </div>
+
+              <div class="field">
+                <label for="cbam-quarter-select">EU CBAM Price</label>
+                <select id="cbam-quarter-select" name="cbamQuarter">
+                  <option value="q1">Q1 2026 — €75.36/t</option>
+                  <option value="q2">Q2 2026 — €75.28/t</option>
+                  <option value="q3" selected>Q3 2026 — €82.32/t</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="slider-control">
+              <div class="slider-label-row">
+                <label for="physical-re-slider">Physical Green Power Share (GEOA / VNM + BESS)</label>
+                <div class="inline-number-wrap">
+                  <input type="number" id="physical-re-input" min="0" max="100" step="1" aria-label="Physical RE share percentage" class="compact-num tabular">
+                  <span class="unit-suffix">%</span>
+                </div>
+              </div>
+              <input type="range" id="physical-re-slider" min="0" max="100" step="1">
+            </div>
+
+            <div id="kvah-warning-banner" class="diagnostic-alert" role="region" aria-label="kVAh versus kWh diagnostic"></div>
+          </form>
+
+          <div class="carbon-results-stack">
+            <div class="card">
+              <div class="card-head">
+                <h3>Emissions &amp; CBAM Tax Impact</h3>
+                <span class="badge badge-emerald" id="active-cea-badge">0.675 tCO2/MWh (V22)</span>
+              </div>
+
+              <dl class="metric-grid metric-grid-4">
+                <div class="metric-box">
+                  <dt>True Active Energy</dt>
+                  <dd class="tabular" id="carbon-active-kwh">0 kWh</dd>
+                </div>
+                <div class="metric-box">
+                  <dt>Baseline Scope 2</dt>
+                  <dd class="tabular" id="carbon-baseline-tco2" data-testid="carbon-baseline-tco2">0.00 tCO2e/mo</dd>
+                </div>
+                <div class="metric-box">
+                  <dt>CO2 Avoided</dt>
+                  <dd class="tabular accent-text" id="carbon-avoided-tco2" data-testid="carbon-avoided-tco2">0.00 tCO2e/mo</dd>
+                </div>
+                <div class="metric-box">
+                  <dt>Annual CBAM Saved</dt>
+                  <dd class="tabular strong-text" id="carbon-cbam-savings-eur" data-testid="carbon-cbam-savings-eur">€0 / yr</dd>
+                </div>
+              </dl>
+
+              <div class="comparison-grid">
+                <article class="compare-box compare-physical">
+                  <div class="compare-head">
+                    <h4>Litt Physical Green Power</h4>
+                    <span class="badge badge-emerald">CBAM &amp; CCTS Valid</span>
+                  </div>
+                  <ul class="compare-list">
+                    <li>Scope 2 Intensity Drop: <strong class="tabular" id="phy-gei-drop">0.000 tCO2e/t</strong></li>
+                    <li>Annual CO2 Cut: <strong class="tabular" id="phy-annual-tco2">0.0 tCO2e/yr</strong></li>
+                    <li>EU CBAM Tax Saved: <strong class="tabular" id="phy-cbam-inr">₹0 / yr</strong></li>
+                    <li>CCTS Compliance: <strong>Direct Scope 2 credit</strong></li>
+                  </ul>
+                </article>
+
+                <article class="compare-box compare-unbundled">
+                  <div class="compare-head">
+                    <h4>Unbundled Paper RECs / I-RECs</h4>
+                    <span class="badge badge-amber">RE100 / RCO Only</span>
+                  </div>
+                  <ul class="compare-list">
+                    <li>CCTS Intensity Drop: <strong class="tabular">0.000 tCO2e/t (Excluded)</strong></li>
+                    <li>EU CBAM Tax Saved: <strong class="tabular">€0 / yr (Disallowed)</strong></li>
+                    <li>Domestic REC Cost (₹340): <strong class="tabular" id="rec-equiv-cost">₹0 / mo</strong></li>
+                    <li>I-REC Spot Cost ($0.50): <strong class="tabular" id="irec-equiv-cost">₹0 / mo</strong></li>
+                  </ul>
+                </article>
+              </div>
+            </div>
+
+            <div class="card" id="assessment-output-card">
+              <div class="card-head">
+                <h3>Verified Assessment &amp; Trade Bridge</h3>
+                <span class="badge badge-neutral" id="assessment-status-badge">Ready</span>
+              </div>
+              <div id="assessment-report-body" class="assessment-body">
+                <p>Click <strong>Generate Verified Assessment</strong> to snapshot this factory's carbon savings and list a verified lot directly on the Trade Desk.</p>
+              </div>
+              <div class="assessment-actions">
+                <button type="button" id="push-to-marketplace-btn" class="btn btn-neon-outline" disabled>
+                  Push Verified Lot to Trade Desk →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- VIEW 3: TRADE (CARBON & REC MARKETPLACE)                           -->
+    <!-- ================================================================== -->
+    <section id="view-trade" class="view-section" hidden>
+      <div class="panel-header">
+        <div>
+          <h2>Carbon &amp; Green Energy Trade Desk</h2>
+          <p class="panel-desc">Start with Litt's flagship Physical GEOA + BESS blocks (CBAM &amp; CCTS eligible), or trade CERC 3.0x BESS RECs, BEE CCTS certificates, I-RECs, Verra VCS, and Gold Standard lots.</p>
+        </div>
+        <div class="panel-actions">
+          <div class="wallet-pill">
+            <span>Treasury:</span>
+            <strong class="tabular" id="market-wallet-display" data-testid="market-wallet-display">₹12,50,000</strong>
+          </div>
+        </div>
+      </div>
+
+      <search class="filter-bar">
+        <div class="filter-group">
+          <label for="market-instrument-filter">Instrument</label>
+          <select id="market-instrument-filter" name="instrumentFilter">
+            <option value="ALL">All Instruments</option>
+            <option value="Physical RE + BESS">Litt Physical RE + BESS</option>
+            <option value="Domestic REC">Domestic REC (CERC / IEX)</option>
+            <option value="BEE CCTS CCC">BEE CCTS CCC</option>
+            <option value="I-REC">I-REC (Evident India)</option>
+            <option value="Verra VCS">Verra VCS</option>
+            <option value="Gold Standard">Gold Standard</option>
+          </select>
+        </div>
+        <div class="filter-group filter-grow">
+          <label for="market-search-input">Search Lots</label>
+          <input type="search" id="market-search-input" name="lotSearch" placeholder="Search Physical GEOA, 3.0x BESS, CCTS, CBAM...">
+        </div>
+        <div class="checkbox-inline">
+          <input type="checkbox" id="filter-cbam-only" name="cbamOnly">
+          <label for="filter-cbam-only">CBAM / CCTS Eligible Only</label>
+        </div>
+      </search>
+
+      <div class="marketplace-layout">
+        <div class="market-left">
+          <div class="card">
+            <div class="card-head">
+              <h3>Available Credit &amp; REC Lots</h3>
+              <span class="badge badge-neutral" id="visible-lots-badge">6 lots</span>
+            </div>
+            <div id="market-lots-grid" class="lots-grid"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h3>Your Holdings &amp; Quick Retire</h3>
+              <span class="badge badge-emerald" id="portfolio-total-badge">100 units held</span>
+            </div>
+            <div id="portfolio-list" class="portfolio-list" role="list" aria-label="Owned carbon credits and RECs"></div>
+          </div>
+        </div>
+
+        <aside class="card trade-desk" aria-labelledby="trade-desk-title">
+          <div class="card-head">
+            <h3 id="trade-desk-title">Order Desk</h3>
+            <span class="badge badge-sky" id="trade-mode-badge">BUY ORDER</span>
+          </div>
+
+          <fieldset class="mode-selector">
+            <legend class="visually-hidden">Select transaction type</legend>
+            <label class="mode-option">
+              <input type="radio" name="tradeMode" value="BUY" checked>
+              <span>Buy</span>
+            </label>
+            <label class="mode-option">
+              <input type="radio" name="tradeMode" value="SELL">
+              <span>Sell</span>
+            </label>
+            <label class="mode-option">
+              <input type="radio" name="tradeMode" value="RETIRE">
+              <span>Retire</span>
+            </label>
+          </fieldset>
+
+          <form id="trade-order-form" class="trade-form">
+            <div class="field">
+              <label for="trade-lot-select">Selected Lot</label>
+              <select id="trade-lot-select" name="lotId" required></select>
+            </div>
+
+            <div class="field">
+              <label for="trade-qty-input">Quantity (Credits / MWh)</label>
+              <input type="number" id="trade-qty-input" name="quantity" min="1" max="10000" step="1" value="25" inputmode="numeric" required>
+            </div>
+
+            <div class="field" id="beneficiary-field" hidden>
+              <label for="trade-beneficiary-input">Beneficiary Entity</label>
+              <input type="text" id="trade-beneficiary-input" name="beneficiary" value="Pune Auto Forge Plant (EU CBAM / ESG)">
+            </div>
+
+            <dl class="order-summary">
+              <div>
+                <dt>Unit Price</dt>
+                <dd class="tabular" id="order-unit-price">₹0</dd>
+              </div>
+              <div>
+                <dt>Available / Held</dt>
+                <dd class="tabular" id="order-avail-qty">0</dd>
+              </div>
+              <div>
+                <dt>Total Order Value</dt>
+                <dd class="tabular strong-text" id="order-total-value">₹0</dd>
+              </div>
+            </dl>
+
+            <p id="trade-validation-msg" class="validation-msg" role="alert" hidden></p>
+
+            <button type="submit" id="execute-trade-btn" class="btn btn-primary btn-full">
+              Execute Buy Order
+            </button>
+          </form>
+
+          <div class="ledger-box">
+            <h4>Recent Activity</h4>
+            <ul id="transaction-ledger" class="ledger-list"></ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+    <!-- ================================================================== -->
+    <!-- VIEW 4: CASE STUDIES (3 BUYER ARCHETYPES + 4-PANEL STORYBOARD)     -->
+    <!-- ================================================================== -->
+    <section id="view-cases" class="view-section" hidden>
+      <div class="band-header cases-header">
+        <span class="eyebrow">Real Indian Buyer Case Studies</span>
+        <h1 class="band-title">How flats, multi-city businesses &amp; factories save with Litt Energy.</h1>
+        <p class="band-sub">Explore verified cost-per-kW math, 4-step flat-owner billing visuals, Madhya Pradesh multi-site bill consolidation, and on-site BESS economics under new Open Access rules.</p>
+      </div>
+
+      <div class="case-switcher" role="group" aria-label="Select buyer case study">
+        <button type="button" class="case-tab-btn is-active" data-case="case-flat">
+          <span>01 · Metro Flat Owner</span>
+          <small>Example: Mumbai High-Rise</small>
+        </button>
+        <button type="button" class="case-tab-btn" data-case="case-mp">
+          <span>02 · Non-Metro Multi-Site</span>
+          <small>Example: Indore Plant + Warehouses &amp; Home</small>
+        </button>
+        <button type="button" class="case-tab-btn" data-case="case-bess">
+          <span>03 · Industrial Estate &amp; Builder BESS</span>
+          <small>Example: Pune Open Access + Lifts</small>
+        </button>
+      </div>
+
+      <!-- CASE 1: METRO FLAT OWNER (EXAMPLE: MUMBAI) + 4-PANEL STORYBOARD -->
+      <div id="case-flat" class="case-panel">
+        <div class="card case-hero-card">
+          <div class="case-hero-head">
+            <div>
+              <span class="badge badge-emerald">Case Study 01 • Metro Flat Owner (Example: Mumbai)</span>
+              <h2>Metro Apartment Owner: Litt Remote Solar vs. Normal Rooftop Solar</h2>
+              <p class="panel-desc">Why 90%+ of Metro apartment owners can't install rooftop solar — and how Litt Energy's utility-scale Virtual Net Metering delivers 35–48% monthly bill savings with zero battery or rooftop hardware.</p>
+            </div>
+            <button type="button" class="btn btn-primary" data-jump-case="flats">Open Flats View in Litt OS →</button>
+          </div>
+
+          <!-- 4-PANEL BILLING STORYBOARD -->
+          <div class="storyboard-section">
+            <h3 class="storyboard-heading">How Metro Flat Billing Works — 4 Visual Steps</h3>
+            <div class="storyboard-grid">
+              <figure class="storyboard-card">
+                <img src="./assets/storyboard_1_bill.jpg" alt="Step 1: Metro flat owner looking at a high monthly electricity bill with no roof access" loading="lazy">
+                <figcaption>
+                  <span class="story-step">Step 1 · High Metro Slabs</span>
+                  <strong>₹8k–₹12k/mo bills, zero roof access</strong>
+                  <p>Apartment terraces are shared; flat owners &amp; renters can't drill panels or claim solo rooftop subsidies.</p>
+                </figcaption>
+              </figure>
+
+              <figure class="storyboard-card">
+                <img src="./assets/storyboard_2_reserve.jpg" alt="Step 2: Reserving 3 kW of remote solar online in 2 minutes on Litt Energy" loading="lazy">
+                <figcaption>
+                  <span class="story-step">Step 2 · Reserve in 2 Mins</span>
+                  <strong>Pick 3 kW remote solar online</strong>
+                  <p>Reserve at ₹50–54k/kW (or ₹0 upfront at ₹4.65/kWh) — 100% portable if you shift flats or cities.</p>
+                </figcaption>
+              </figure>
+
+              <figure class="storyboard-card">
+                <img src="./assets/storyboard_3_farm.jpg" alt="Step 3: Remote desert solar farm synced via Litt OS IoT meter" loading="lazy">
+                <figcaption>
+                  <span class="story-step">Step 3 · Desert Sun Generates</span>
+                  <strong>~400 kWh/mo synced live via Litt OS</strong>
+                  <p>High-irradiance solar parks generate 15% more power than hazy urban roofs with zero O&amp;M for you.</p>
+                </figcaption>
+              </figure>
+
+              <figure class="storyboard-card">
+                <img src="./assets/storyboard_4_savings.jpg" alt="Step 4: Monthly electricity bill automatically offset via Bharat Connect BBPS credits" loading="lazy">
+                <figcaption>
+                  <span class="story-step">Step 4 · Automatic Bill Cut</span>
+                  <strong>Save 35–48% via Bharat Connect (BBPS)</strong>
+                  <p>Solar credits auto-apply to your monthly DISCOM bill every month. Zero hardware on your flat.</p>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- LITT FIRST + HIGHLIGHTED + BOLDER -->
+          <div class="case-compare-grid">
+            <div class="compare-box compare-litt-featured">
+              <div class="compare-head">
+                <h4>★ Litt Remote Solar (3 kW Digital / VNM)</h4>
+                <span class="badge badge-flagship">₹50k–₹54k / kW • Zero Hardware</span>
+              </div>
+              <ul class="compare-list compare-list-bold">
+                <li><strong>Built at ₹36–40k/kW Utility Scale:</strong> Delivers <strong>25–35% healthy margin for Litt</strong> with zero installation trucks.</li>
+                <li><strong>Metro Example (Mumbai — Adani / Tata Power):</strong> Save <strong>₹1,800–₹2,600/mo</strong> (35–48% off ₹7.45–₹10.50+ upper slabs).</li>
+                <li><strong>100% Portable &amp; Zero Roof NOC:</strong> Move flats or cities anytime — your solar credits travel with your account.</li>
+                <li><strong>No Battery Needed:</strong> Pure Virtual Net Metering solar keeps flat economics simple and high-ROI.</li>
+              </ul>
+            </div>
+
+            <div class="compare-box compare-legacy">
+              <div class="compare-head">
+                <h4>Normal Residential Rooftop Solar (3 kW)</h4>
+                <span class="badge badge-amber">₹55k–₹75k / kW Gross</span>
+              </div>
+              <ul class="compare-list">
+                <li><strong>Capex &amp; Subsidy Lockout:</strong> ₹1.65–₹2.30L gross; most flat owners cannot claim PM Surya Ghar without RWA terrace ownership.</li>
+                <li><strong>Roof Required:</strong> 300 sq. ft. shadow-free private roof + society permissions.</li>
+                <li><strong>Zero Portability:</strong> Panels are bolted to the roof if you relocate.</li>
+                <li><strong>Ongoing O&amp;M:</strong> Owner pays cleaning, marine corrosion upkeep &amp; inverter replacement.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CASE 2: NON-METRO MULTI-SITE (EXAMPLE: INDORE, MP) + 4-PANEL STORYBOARD -->
+      <div id="case-mp" class="case-panel" hidden>
+        <div class="card case-hero-card">
+          <div class="case-hero-head">
+            <div>
+              <span class="badge badge-sky">Case Study 02 • Non-Metro Multi-Site Business (Example: Indore, MP)</span>
+              <h2>Non-Metro Industrial Group: Factory + Warehouses + Home Combined Into One Bill</h2>
+              <p class="panel-desc">How a multi-site business anchored in Indore combines its manufacturing plant, state-wide warehouses, and promoter residence under MPERC GNM &amp; Intra-State GEOA into ONE single-window Litt OS invoice.</p>
+            </div>
+            <button type="button" class="btn btn-primary" data-jump-case="multicity">Open Multi-Site View in Litt OS →</button>
+          </div>
+
+          <!-- 4-PANEL MULTI-SITE STORYBOARD -->
+          <div class="storyboard-section">
+            <h3 class="storyboard-heading">How Multi-Site Combined Billing Works — 4 Visual Steps</h3>
+            <div class="storyboard-grid">
+              <figure class="storyboard-card">
+                <img src="./assets/case2_1_scattered.jpg" alt="Step 1: Business owner managing three separate high electricity bills across factory, warehouse, and home" loading="lazy">
+                <figcaption>
+                  <span class="story-step">Step 1 · Scattered Bills</span>
+                  <strong>3+ meters across different DISCOMs</strong>
+                  <p>Factory, regional warehouses, and residence pay separate ₹8.40–₹9.20/kWh bills with zero pooling.</p>
+                </figcaption>
+              </figure>
+
+              <figure class="storyboard-card">
+                <img src="./assets/case2_2_pool.jpg" alt="Step 2: Linking factory, warehouse, and home meters into one Litt OS hub" loading="lazy">
+                <figcaption>
+                  <span class="story-step">Step 2 · Link Into Litt OS</span>
+                  <strong>Pool all meters in one window</strong>
+                  <p>Litt OS maps same-DISCOM sites to MPERC GNM and ≥100 kW HT sites to Intra-State GEOA automatically.</p>
+                </figcaption>
+              </figure>
+
+              <figure class="storyboard-card">
+                <img src="./assets/case2_3_wheeling.svg" alt="Step 3: Remote solar park wheeling clean power to factory, warehouse, and home simultaneously" loading="lazy">
+                <figcaption>
+                  <span class="story-step">Step 3 · State-Wide Wheeling</span>
+                  <strong>One solar + BESS pool powers all sites</strong>
+                  <p>Remote generation offsets the 600 kW Indore plant, warehouses, and residence simultaneously.</p>
+                </figcaption>
+              </figure>
+
+              <figure class="storyboard-card">
+                <img src="./assets/case2_4_onebill.svg" alt="Step 4: Single unified consolidated electricity invoice showing 38 percent savings and carbon proof" loading="lazy">
+                <figcaption>
+                  <span class="story-step">Step 4 · One Unified Bill</span>
+                  <strong>38.6% lower spend + Scope 2 proof</strong>
+                  <p>Pay one consolidated net bill via Bharat Connect while logging verified CCTS carbon reductions.</p>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- LITT FIRST + HIGHLIGHTED + BOLDER -->
+          <div class="case-compare-grid">
+            <div class="compare-box compare-litt-featured">
+              <div class="compare-head">
+                <h4>★ Litt OS Consolidated Multi-Site Billing (MP)</h4>
+                <span class="badge badge-flagship">Saves ₹6.21 Lakh / mo (38.6%)</span>
+              </div>
+              <ul class="compare-list compare-list-bold">
+                <li><strong>One Consolidated Invoice:</strong> Combines 600 kW Indore Factory (MPWZ) + 270 kW Warehouses + 15 kW Home into 1 net bill (₹16.10L → <strong>₹9.89L/mo</strong>).</li>
+                <li><strong>MPERC Compliant Routing:</strong> Same-DISCOM GNM + ≥100 kW Intra-State GEOA + BBPS residence credits — respecting MPERC mutual-exclusion rules.</li>
+                <li><strong>Audit-Ready Carbon Credits:</strong> Physical GEOA metering unlocks genuine BEE CCTS Scope 2 reduction.</li>
+              </ul>
+            </div>
+
+            <div class="compare-box compare-legacy">
+              <div class="compare-head">
+                <h4>Traditional Multi-DISCOM Billing</h4>
+                <span class="badge badge-amber">₹16.10 Lakh / mo Unoptimized</span>
+              </div>
+              <ul class="compare-list">
+                <li><strong>Fragmented Portals:</strong> Separate accounts across MPWZ, MPMKVVCL &amp; MPPKVVCL with manual reconciliation.</li>
+                <li><strong>Trapped Surplus:</strong> Rooftop solar on one shed cannot offset power bills at a warehouse or residence elsewhere.</li>
+                <li><strong>Zero Carbon Value:</strong> No unified 15-min ABT data for industrial carbon or buyer ESG audits.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CASE 3: INDUSTRIAL ESTATE & BUILDER BESS (EXAMPLE: PUNE) + 4-PANEL STORYBOARD -->
+      <div id="case-bess" class="case-panel" hidden>
+        <div class="card case-hero-card">
+          <div class="case-hero-head">
+            <div>
+              <span class="badge badge-flagship">Case Study 03 • Industrial Estate &amp; High-Rise BESS (Example: Pune)</span>
+              <h2>Builder Lifts Backup &amp; Factory Open Access BESS — Under New Storage Rules</h2>
+              <p class="panel-desc">Turning on-site &amp; co-located LFP battery storage from a diesel backup expense into a 4-layer profit engine under Open Access, CERC 3.0x BESS RECs, and housing-society micro-grid rules.</p>
+            </div>
+            <button type="button" class="btn btn-primary" data-jump-case="industrial">Open Large MW-Scale in Litt OS →</button>
+          </div>
+
+          <!-- 4-PANEL BESS STORYBOARD -->
+          <div class="storyboard-section">
+            <h3 class="storyboard-heading">How On-Site &amp; Open Access BESS Pays for Itself — 4 Visual Steps</h3>
+            <div class="storyboard-grid">
+              <figure class="storyboard-card">
+                <img src="./assets/case3_1_diesel.jpg" alt="Step 1: Noisy expensive diesel generator and evening peak tariff spikes at a factory and high-rise" loading="lazy">
+                <figcaption>
+                  <span class="story-step">Step 1 · Diesel &amp; Peak Pain</span>
+                  <strong>₹26/kWh diesel &amp; ₹14/kWh ToD peaks</strong>
+                  <p>Builders burn diesel for lifts during blackouts; factories get hit by 25% evening peak grid surcharges.</p>
+                </figcaption>
+              </figure>
+
+              <figure class="storyboard-card">
+                <img src="./assets/case3_2_charge.jpg" alt="Step 2: Sleek LFP battery storage container charging cleanly from midday solar power" loading="lazy">
+                <figcaption>
+                  <span class="story-step">Step 2 · Charge on Cheap Sun</span>
+                  <strong>Store ₹1.86–₹3.65/kWh midday solar</strong>
+                  <p>On-site or co-located LFP BESS charges during low-cost solar hours with zero diesel fumes or noise.</p>
+                </figcaption>
+              </figure>
+
+              <figure class="storyboard-card">
+                <img src="./assets/case3_3_switch.jpg" alt="Step 3: Battery silently powering high-rise lifts and factory CNC machines during evening peak" loading="lazy">
+                <figcaption>
+                  <span class="story-step">Step 3 · Silent Peak Power</span>
+                  <strong>&lt;20 ms lift backup &amp; peak shaving</strong>
+                  <p>Instant switchover for apartment lifts (zero trapped passengers) and peak-hour shaving for factory CNC lines.</p>
+                </figcaption>
+              </figure>
+
+              <figure class="storyboard-card">
+                <img src="./assets/case3_4_stack.svg" alt="Step 4: Three-layer savings stack showing lower peak bills, 3x BESS RECs, and EU CBAM compliance" loading="lazy">
+                <figcaption>
+                  <span class="story-step">Step 4 · 4-Layer Revenue Stack</span>
+                  <strong>Peak Cut + 3.0x RECs + CBAM Hedge</strong>
+                  <p>Earn CERC 3.0x BESS RECs for 15 years, TRAS/SRAS ancillary fees, and EU CBAM carbon savings.</p>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- LITT FIRST + HIGHLIGHTED + BOLDER -->
+          <div class="case-compare-grid">
+            <article class="compare-box compare-litt-featured">
+              <div class="compare-head">
+                <h4>★ Litt Open Access + On-Site BESS (Pune Industrial &amp; High-Rise)</h4>
+                <span class="badge badge-flagship">55–65% Lower OPEX • 4-Layer Stack</span>
+              </div>
+              <ul class="compare-list compare-list-bold">
+                <li><strong>High-Rise Lifts (Builder / RWA):</strong> 100–500 kWh LFP BESS delivers <strong>&lt;20 ms seamless switchover</strong> at 55–65% lower cost than DG sets (MERC Reg 2.1(z)(a) storage micro-grid compliant).</li>
+                <li><strong>Factory Open Access Peak Shaving:</strong> Displaces <strong>₹11.52–₹14.40/kWh</strong> Pune HT evening peaks using daytime solar.</li>
+                <li><strong>CERC 3.0x BESS REC (15 Years) + TRAS/SRAS:</strong> Triple RECs (₹1,020/MWh) + ancillary grid revenue with zero ISTS charges (Reg 22).</li>
+                <li><strong>EU CBAM &amp; CCTS Protection:</strong> Time-matched physical green power cuts €75–€82/tCO2e export tax exposure.</li>
+              </ul>
+            </article>
+
+            <article class="compare-box compare-legacy">
+              <div class="compare-head">
+                <h4>Legacy Diesel DG Sets &amp; Unbuffered Peak Grid</h4>
+                <span class="badge badge-amber">₹24–₹28/kWh DG • Zero Credits</span>
+              </div>
+              <ul class="compare-list">
+                <li><strong>High Diesel Cost &amp; Lag:</strong> ₹24–₹28/kWh fuel + AMC, 15–30 second lift blackout lag, noise &amp; air-quality compliance penalties.</li>
+                <li><strong>Full Evening ToD Hit:</strong> Factories pay maximum 20–25% evening surcharges plus CERC DSM deviation penalties.</li>
+                <li><strong>Zero REC / Carbon Upside:</strong> No 3.0x REC eligibility and full EU CBAM default-emission penalties on exports.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- CROSS-BUYER SYNTHESIS: CARBON + CBAM + MARGINS -->
+      <div class="card synthesis-card">
+        <div class="card-head">
+          <div>
+            <span class="eyebrow">The Litt OS Flywheel Across All 3 Buyers</span>
+            <h3>Higher-Quality Carbon &amp; CBAM for Industries + High-Margin Savings for Flats</h3>
+          </div>
+          <button type="button" class="btn btn-neon-outline" data-jump="trade">Explore Carbon Trade Desk →</button>
+        </div>
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <span class="pillar-num">FOR INDUSTRIES</span>
+            <h4>Audit-Ready CBAM &amp; CCTS Credits</h4>
+            <p>15-min ABT-metered physical GEOA + BESS power legally lowers Scope 2 GEI under India's CCTS and cuts EU CBAM border taxes (€75–€82/tCO2e) — unlike cheap paper RECs.</p>
+          </div>
+          <div class="pillar-card">
+            <span class="pillar-num">FOR FLAT OWNERS</span>
+            <h4>Healthy Margins + Real Bill Cuts</h4>
+            <p>Utility-scale solar (₹38k/kW) sold digitally at ₹52k/kW (or ₹4.65/kWh) gives Litt 25–35% margins with zero rooftop trucks, while flat owners still save 30–48% monthly.</p>
+          </div>
+          <div class="pillar-card">
+            <span class="pillar-num">FOR STORAGE ASSETS</span>
+            <h4>3.0x BESS RECs + Grid Ancillary</h4>
+            <p>Every on-site or co-located battery unlocks triple CERC RECs for 15 years and TRAS/SRAS ancillary revenue — turning backup hardware into a compounding asset.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- VIEW 5: CONTACT & FOUNDER PAGE                                     -->
+    <!-- ================================================================== -->
+    <section id="view-contact" class="view-section" hidden>
+      <div class="contact-layout">
+        <div class="card founder-card">
+          <span class="badge badge-emerald">Founder &amp; Leadership</span>
+          <h1>Connect with Litt Energy</h1>
+          <p class="panel-desc">Whether you are a flat owner looking for zero-hardware solar savings, an MP/Maharashtra/Rajasthan industrial group consolidating bills, or a policy/climate partner — reach out directly.</p>
+
+          <div class="founder-profile-box">
+            <div class="founder-avatar" aria-hidden="true">GS</div>
+            <div>
+              <h2 class="founder-name">Ghanshyam Singh</h2>
+              <p class="founder-role">Founder, Litt Energy</p>
+              <a href="mailto:ghanshyam@littenergy.in" class="founder-email" data-testid="founder-email">ghanshyam@littenergy.in</a>
+            </div>
+          </div>
+
+          <dl class="founder-facts">
+            <div>
+              <dt>Traction</dt>
+              <dd>1–2 MW Govt. of Rajasthan Contract</dd>
+            </div>
+            <div>
+              <dt>Incubation</dt>
+              <dd>VCCE Technology Business Incubator (ex-AIC Catalyst)</dd>
+            </div>
+            <div>
+              <dt>Focus Markets</dt>
+              <dd>Virtual Net Metering (VNM), GEOA, BESS &amp; CCTS/CBAM Carbon</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form id="contact-inquiry-form" class="card contact-form-card">
+          <h2>Send a Direct Inquiry</h2>
+          <p class="subline">Messages route directly to <strong>ghanshyam@littenergy.in</strong>.</p>
+
+          <div class="field">
+            <label for="contact-name">Your Name</label>
+            <input type="text" id="contact-name" name="name" required placeholder="e.g., Rajesh Sharma">
+          </div>
+
+          <div class="form-row-2">
+            <div class="field">
+              <label for="contact-email">Work / Personal Email</label>
+              <input type="email" id="contact-email" name="email" required placeholder="you@company.com">
+            </div>
+            <div class="field">
+              <label for="contact-segment">Buyer Type</label>
+              <select id="contact-segment" name="segment">
+                <option value="Flat Owner (BLR / Noida / Mumbai)">Flat Owner (BLR / Noida / Mumbai)</option>
+                <option value="Factory / MSME (100 kW – 10+ MW)">Factory / MSME (100 kW – 10+ MW)</option>
+                <option value="Multi-Site Business (e.g. MP / Pan-India)">Multi-Site Business</option>
+                <option value="Builder / RWA (Lifts & BESS)">Builder / RWA (Lifts &amp; BESS)</option>
+                <option value="Policy / Investor / Grant Partner">Policy / Investor / Grant Partner</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="contact-message">Monthly Bill / Load Details</label>
+            <textarea id="contact-message" name="message" rows="4" required placeholder="Share your city, approximate monthly electricity bill or kW load, and what you'd like to explore..."></textarea>
+          </div>
+
+          <div id="contact-confirmation" class="status-banner" role="status" hidden></div>
+
+          <div class="contact-form-actions">
+            <button type="submit" id="contact-submit-btn" class="btn btn-primary">Send Inquiry</button>
+            <a href="mailto:ghanshyam@littenergy.in?subject=Litt%20Energy%20Inquiry" class="btn btn-secondary">Open Email App ↗</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- STRUCTURED 4-COLUMN SITEMAP FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-sitemap">
+      <div class="footer-col">
+        <strong class="footer-brand">Litt Energy</strong>
+        <p class="footer-tagline">Virtual Net Metering, Open Access Storage &amp; Carbon OS for India's flats, offices, and factories.</p>
+        <p class="footer-founder">Founded by <strong>Ghanshyam Singh</strong> · <a href="mailto:ghanshyam@littenergy.in">ghanshyam@littenergy.in</a></p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Platform Sitemap</h4>
+        <ul>
+          <li><button type="button" class="footer-nav-link" data-footer-view="home">Home (Overview)</button></li>
+          <li><button type="button" class="footer-nav-link" data-footer-view="cases">Buyer Case Studies</button></li>
+          <li><button type="button" class="footer-nav-link" data-footer-view="os" data-footer-tab="tab-billing">Litt OS — Multi-Entity Billing</button></li>
+          <li><button type="button" class="footer-nav-link" data-footer-view="os" data-footer-tab="tab-carbon">Litt OS — Carbon &amp; CBAM Engine</button></li>
+          <li><button type="button" class="footer-nav-link" data-footer-view="trade">Carbon &amp; REC Trade Desk</button></li>
+          <li><button type="button" class="footer-nav-link" data-footer-view="contact">Contact &amp; Founder</button></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Case Studies</h4>
+        <ul>
+          <li><button type="button" class="footer-nav-link" data-footer-case="case-flat">Metro Flat Owner (Mumbai)</button></li>
+          <li><button type="button" class="footer-nav-link" data-footer-case="case-mp">Non-Metro Multi-Site (Indore)</button></li>
+          <li><button type="button" class="footer-nav-link" data-footer-case="case-bess">Industrial Estate &amp; Builder BESS (Pune)</button></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Verified Regulatory Sources</h4>
+        <ul>
+          <li><a href="https://www.iexindia.com/" target="_blank" rel="noopener noreferrer">IEX India Spot &amp; DAM ↗</a></li>
+          <li><a href="https://cercind.gov.in/regulations/207-GAZ.pdf" target="_blank" rel="noopener noreferrer">CERC REC 3.0x BESS (2026) ↗</a></li>
+          <li><a href="https://www.beeindia.gov.in" target="_blank" rel="noopener noreferrer">BEE Indian Carbon Market (CCTS) ↗</a></li>
+          <li><a href="https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en" target="_blank" rel="noopener noreferrer">EU CBAM Official Portal ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Litt Energy • Ghanshyam Singh • Grounded in live CERC, RERC, DERC, MERC, KERC, MPERC &amp; CEA v22 data.</span>
+    </div>
+  </footer>
+
+  <!-- NATIVE MODAL 1: ADD NEW ENTITY -->
+  <dialog id="add-entity-dialog" aria-labelledby="add-entity-title" closedby="any">
+    <div class="dialog-head">
+      <h1 id="add-entity-title">Add Flat, Office or Factory</h1>
+      <button type="button" class="btn-icon-close" data-close-dialog="add-entity-dialog" aria-label="Close add entity dialog">✕</button>
+    </div>
+    <form id="add-entity-form" class="dialog-form">
+      <div class="field">
+        <label for="new-entity-name">Entity / Facility Name</label>
+        <input type="text" id="new-entity-name" name="name" required placeholder="e.g., Bhiwadi Auto Stamping Unit" autofocus>
+      </div>
+      <div class="form-row-2">
+        <div class="field">
+          <label for="new-entity-state">State</label>
+          <select id="new-entity-state" name="state" required>
+            <option value="Rajasthan">Rajasthan (JVVNL)</option>
+            <option value="Delhi">Delhi (BRPL / TPDDL)</option>
+            <option value="Maharashtra">Maharashtra (MSEDCL)</option>
+            <option value="Karnataka">Karnataka (BESCOM)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="new-entity-category">Segment</label>
+          <select id="new-entity-category" name="category" required>
+            <option value="Industrial HT">Industrial HT</option>
+            <option value="Commercial">Commercial</option>
+            <option value="Residential RWA">Residential RWA</option>
+            <option value="Government">Government</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row-3">
+        <div class="field">
+          <label for="new-entity-load">Monthly Load (kWh)</label>
+          <input type="number" id="new-entity-load" name="monthlyLoadKwh" min="100" max="2000000" step="1" value="75000" required>
+        </div>
+        <div class="field">
+          <label for="new-entity-tariff">Tariff (₹/kWh)</label>
+          <input type="number" id="new-entity-tariff" name="gridTariffInr" min="1" max="25" step="0.01" value="8.80" required>
+        </div>
+        <div class="field">
+          <label for="new-entity-solar">Solar (kW)</label>
+          <input type="number" id="new-entity-solar" name="solarKw" min="1" max="3000" step="1" value="350" required>
+        </div>
+      </div>
+      <div class="form-row-2">
+        <div class="field">
+          <label for="new-entity-bess">Battery (kWh)</label>
+          <input type="number" id="new-entity-bess" name="bessKwh" min="0" max="3000" step="1" value="200" required>
+        </div>
+        <div class="field">
+          <label for="new-entity-tod">Peak Surcharge (%)</label>
+          <input type="number" id="new-entity-tod" name="todSurchargePct" min="0" max="50" step="1" value="15" required>
+        </div>
+      </div>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-secondary" data-close-dialog="add-entity-dialog">Cancel</button>
+        <button type="submit" class="btn btn-primary">Add Entity</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- NATIVE MODAL 2: LOT METADATA INSPECTOR -->
+  <dialog id="lot-detail-dialog" aria-labelledby="lot-detail-title" closedby="any">
+    <div class="dialog-head">
+      <h1 id="lot-detail-title">Lot Details &amp; Source</h1>
+      <button type="button" class="btn-icon-close" data-close-dialog="lot-detail-dialog" aria-label="Close lot inspection dialog">✕</button>
+    </div>
+    <div id="lot-detail-content" class="dialog-body"></div>
+    <div class="dialog-actions">
+      <button type="button" class="btn btn-secondary" data-close-dialog="lot-detail-dialog">Close</button>
+      <button type="button" id="lot-detail-select-btn" class="btn btn-primary">Load Into Order Desk</button>
+    </div>
+  </dialog>
+
+  <!-- NATIVE MODAL 3: RETIREMENT CERTIFICATE -->
+  <dialog id="retire-cert-dialog" aria-labelledby="retire-cert-title" closedby="any">
+    <div class="dialog-head">
+      <h1 id="retire-cert-title">Verified Retirement Certificate</h1>
+      <button type="button" class="btn-icon-close" data-close-dialog="retire-cert-dialog" aria-label="Close retirement certificate">✕</button>
+    </div>
+    <div id="retire-cert-content" class="certificate-box" data-testid="retirement-certificate"></div>
+    <div class="dialog-actions">
+      <button type="button" class="btn btn-primary" data-close-dialog="retire-cert-dialog">Done</button>
+    </div>
+  </dialog>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

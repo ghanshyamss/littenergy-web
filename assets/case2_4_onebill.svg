@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#051c14"/>
+      <stop offset="100%" stop-color="#0d3527"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg2)"/>
+  <circle cx="510" cy="80" r="90" fill="#34d399" opacity="0.12"/>
+  <!-- Unified Invoice Card -->
+  <g transform="translate(150, 42)">
+    <rect width="340" height="276" rx="20" fill="#0a281d" stroke="#34d399" stroke-width="2.5"/>
+    <!-- Header bar -->
+    <rect x="24" y="24" width="140" height="14" rx="7" fill="#34d399"/>
+    <circle cx="300" cy="31" r="14" fill="#10b981"/>
+    <path d="M294 31 L298 35 L307 26" fill="none" stroke="#04140d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- 3 Combined Meter Rows -->
+    <rect x="24" y="64" width="292" height="34" rx="8" fill="#113d2d"/>
+    <circle cx="42" cy="81" r="7" fill="#34d399"/>
+    <rect x="60" y="76" width="130" height="10" rx="5" fill="#ecfdf5"/>
+    <rect x="236" y="76" width="64" height="10" rx="5" fill="#6ee7b7"/>
+
+    <rect x="24" y="108" width="292" height="34" rx="8" fill="#0f343d"/>
+    <circle cx="42" cy="125" r="7" fill="#22d3ee"/>
+    <rect x="60" y="120" width="145" height="10" rx="5" fill="#ecfeff"/>
+    <rect x="236" y="120" width="64" height="10" rx="5" fill="#67e8f9"/>
+
+    <rect x="24" y="152" width="292" height="34" rx="8" fill="#1c3515"/>
+    <circle cx="42" cy="169" r="7" fill="#a3e635"/>
+    <rect x="60" y="164" width="115" height="10" rx="5" fill="#f7fee7"/>
+    <rect x="236" y="164" width="64" height="10" rx="5" fill="#bef264"/>
+
+    <!-- Big Downward Savings Arrow + Carbon Leaf Badge -->
+    <rect x="24" y="204" width="180" height="48" rx="12" fill="#064e3b" stroke="#34d399" stroke-width="1.5"/>
+    <path d="M52 218 V238 M44 230 L52 238 L60 230" fill="none" stroke="#a3e635" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="76" y="218" width="108" height="10" rx="5" fill="#ecfdf5"/>
+    <rect x="76" y="233" width="76" height="8" rx="4" fill="#6ee7b7"/>
+
+    <circle cx="272" cy="228" r="28" fill="#10b981" opacity="0.22" stroke="#34d399" stroke-width="2"/>
+    <path d="M262 234 C262 220 274 214 284 216 C282 228 274 238 262 234 Z" fill="#a3e635"/>
+  </g>
+</svg>

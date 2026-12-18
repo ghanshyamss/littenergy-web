@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#062218"/>
+      <stop offset="100%" stop-color="#0d3b2b"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#facc15"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sky)"/>
+  <!-- Sun -->
+  <circle cx="98" cy="86" r="36" fill="#facc15" opacity="0.92"/>
+  <circle cx="98" cy="86" r="52" fill="#facc15" opacity="0.18"/>
+  <!-- Ground -->
+  <path d="M0 278 Q180 250 340 276 T640 272 L640 360 L0 360 Z" fill="#071f16"/>
+  <!-- Solar Farm Left -->
+  <g transform="translate(36, 206)">
+    <polygon points="0,48 26,10 130,10 104,48" fill="#0e4a38" stroke="#34d399" stroke-width="2"/>
+    <line x1="34" y1="10" x2="18" y2="48" stroke="#34d399" stroke-width="1.2" opacity="0.7"/>
+    <line x1="66" y1="10" x2="50" y2="48" stroke="#34d399" stroke-width="1.2" opacity="0.7"/>
+    <line x1="98" y1="10" x2="82" y2="48" stroke="#34d399" stroke-width="1.2" opacity="0.7"/>
+    <line x1="13" y1="29" x2="117" y2="29" stroke="#34d399" stroke-width="1.2" opacity="0.7"/>
+  </g>
+  <!-- Grid Pylon Center -->
+  <g transform="translate(274, 108)" stroke="#6ee7b7" stroke-width="2.2" fill="none">
+    <path d="M26 0 L8 168 M26 0 L44 168 M0 38 L52 38 M6 78 L46 78 M12 118 L40 118"/>
+    <circle cx="26" cy="0" r="5" fill="#34d399"/>
+  </g>
+  <!-- Wheeling Neon Beams -->
+  <path d="M160 226 C220 200 236 146 274 146" fill="none" stroke="url(#beam)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M326 146 C385 146 410 92 462 92" fill="none" stroke="#34d399" stroke-width="3.5" stroke-dasharray="10 6"/>
+  <path d="M326 146 L462 184" fill="none" stroke="#22d3ee" stroke-width="3.5" stroke-dasharray="10 6"/>
+  <path d="M326 146 C385 146 408 266 462 266" fill="none" stroke="#a3e635" stroke-width="3.5" stroke-dasharray="10 6"/>
+  <!-- 3 Destination Buildings -->
+  <!-- Factory -->
+  <g transform="translate(466, 56)">
+    <rect width="136" height="66" rx="12" fill="#0b3124" stroke="#34d399" stroke-width="2"/>
+    <path d="M22 46 V26 L36 34 V26 L50 34 V46 Z" fill="#34d399"/>
+    <rect x="66" y="22" width="54" height="8" rx="4" fill="#ecfdf5"/>
+    <rect x="66" y="36" width="38" height="6" rx="3" fill="#6ee7b7"/>
+  </g>
+  <!-- Warehouse -->
+  <g transform="translate(466, 150)">
+    <rect width="136" height="66" rx="12" fill="#092c38" stroke="#22d3ee" stroke-width="2"/>
+    <path d="M18 46 V28 L36 18 L54 28 V46 Z" fill="#22d3ee"/>
+    <rect x="66" y="22" width="54" height="8" rx="4" fill="#ecfeff"/>
+    <rect x="66" y="36" width="42" height="6" rx="3" fill="#67e8f9"/>
+  </g>
+  <!-- Home -->
+  <g transform="translate(466, 240)">
+    <rect width="136" height="66" rx="12" fill="#172c12" stroke="#a3e635" stroke-width="2"/>
+    <path d="M22 46 V32 L36 20 L50 32 V46 Z" fill="#a3e635"/>
+    <rect x="66" y="22" width="54" height="8" rx="4" fill="#f7fee7"/>
+    <rect x="66" y="36" width="34" height="6" rx="3" fill="#bef264"/>
+  </g>
+</svg>
