@@ -463,18 +463,25 @@ function setupNavigation() {
     menuBtn.classList.toggle('is-open', open);
     menuBtn.setAttribute('aria-expanded', String(open));
     menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-    drawer.classList.toggle('is-open', open);
     drawer.setAttribute('aria-hidden', String(!open));
     document.body.classList.toggle('drawer-open', open);
 
     if (open) {
       backdrop.hidden = false;
-      requestAnimationFrame(() => backdrop.classList.add('is-open'));
+      drawer.hidden = false;
+      requestAnimationFrame(() => {
+        backdrop.classList.add('is-open');
+        drawer.classList.add('is-open');
+      });
     } else {
       backdrop.classList.remove('is-open');
+      drawer.classList.remove('is-open');
       backdropHideTimer = setTimeout(() => {
-        if (!drawer.classList.contains('is-open')) backdrop.hidden = true;
-      }, 300);
+        if (!drawer.classList.contains('is-open')) {
+          backdrop.hidden = true;
+          drawer.hidden = true;
+        }
+      }, 390);
     }
   };
 
